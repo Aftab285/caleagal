@@ -12,8 +12,8 @@ export const metadata: Metadata = getMultilingualMetadata({
   locale: 'es',
   enPath: '/about',
   esPath: '/es/quienes-somos',
-  title: 'Quiénes Somos | Sobre CALegalSource y DPA Law',
-  description: 'Conozca la misión de CALegalSource, plataforma operada por DPA Attorneys at Law para conectar a los californianos con abogados calificados en los 58 condados.',
+  title: 'Quiénes Somos | Sobre CALegalSource',
+  description: 'Conozca la misión de CALegalSource, plataforma dedicada a conectar a los californianos con abogados calificados en los 58 condados.',
 });
 
 export default function SpanishAboutUsPage() {
@@ -33,7 +33,7 @@ export default function SpanishAboutUsPage() {
               Quiénes Somos
             </h1>
             <p className="text-gray-300 text-base sm:text-lg max-w-3xl leading-relaxed">
-              CALegalSource es un servicio de conexión legal en California operado por DPA Attorneys at Law para brindar acceso confiable, transparente y oportuno a la justicia.
+              CALegalSource es un servicio de conexión legal en California dedicado a brindar acceso confiable, transparente y oportuno a la justicia.
             </p>
           </div>
         </div>
@@ -51,16 +51,15 @@ export default function SpanishAboutUsPage() {
           <section className="p-8 rounded-2xl bg-[#f8fafc] border border-gray-200 space-y-4">
             <div className="flex items-center gap-2 text-[#0f233a] font-bold text-lg font-playfair">
               <Building2 className="w-5 h-5 text-[#3d7826]" />
-              <span>Operador de la Plataforma: DPA Attorneys at Law</span>
+              <span>Cobertura Estatal en California</span>
             </div>
             <p className="text-xs sm:text-sm text-gray-600">
-              CALegalSource es una plataforma de servicios legales operada por DPA Attorneys at Law.
+              CALegalSource es una plataforma de asistencia legal y conexión con abogados enfocada exclusivamente en las leyes y tribunales de California.
             </p>
             <div className="text-xs text-gray-600 space-y-1 pl-4 border-l-2 border-[#3d7826]">
-              <p className="font-semibold text-gray-800">Oficina Principal en San Diego:</p>
-              <p>8880 Rio San Diego Dr., Suite 800</p>
-              <p>San Diego, CA 92108</p>
-              <p>Correo Electrónico: questions@dpalaw.com</p>
+              <p className="font-semibold text-gray-800">Alcance en Todo el Estado:</p>
+              <p>Atención en línea en los 58 condados de California</p>
+              <p>Soporte completamente bilingüe en inglés y español</p>
             </div>
           </section>
 

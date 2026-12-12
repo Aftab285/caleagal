@@ -31,7 +31,7 @@ export default function ContactPage() {
       });
 
       if (!res.ok) {
-        throw new Error('Failed to send message. Please try again or call our office.');
+        throw new Error('Failed to send message. Please try again.');
       }
 
       setStatus('success');
@@ -80,29 +80,20 @@ export default function ContactPage() {
                 </p>
               </div>
 
-              {/* DPA Attorneys at Law Location Card */}
+              {/* Platform Coverage Card */}
               <div className="bg-[#f8fafc] p-6 rounded-2xl border border-gray-200 space-y-4 shadow-xs">
                 <div className="flex items-center gap-2 text-[#0f233a] font-bold text-base">
                   <Building2 className="w-5 h-5 text-[#3d7826]" />
-                  <span>Operated By: DPA Attorneys at Law</span>
+                  <span>CA Legal Source — California Coverage</span>
                 </div>
 
                 <div className="space-y-3 text-xs sm:text-sm text-gray-700">
                   <div className="flex items-start gap-3">
                     <MapPin className="w-4 h-4 text-[#3d7826] shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-gray-900 block font-semibold">San Diego Office</strong>
-                      <p className="text-gray-600">8880 Rio San Diego Dr.</p>
-                      <p className="text-gray-600">Suite 800</p>
-                      <p className="text-gray-600">San Diego, CA 92108</p>
+                      <strong className="text-gray-900 block font-semibold">Serving All 58 California Counties</strong>
+                      <p className="text-gray-600">Statewide online legal matching and administrative support across California.</p>
                     </div>
-                  </div>
-
-                  <div className="flex items-center gap-3 pt-2 border-t border-gray-200">
-                    <Mail className="w-4 h-4 text-[#3d7826] shrink-0" />
-                    <a href="mailto:questions@dpalaw.com" className="font-medium text-[#0f233a] hover:text-[#3d7826]">
-                      questions@dpalaw.com
-                    </a>
                   </div>
                 </div>
               </div>
@@ -130,7 +121,7 @@ export default function ContactPage() {
                       Message Received
                     </h4>
                     <p className="text-xs sm:text-sm text-gray-700 leading-relaxed max-w-md mx-auto">
-                      Thank you for contacting us. Your message has been sent directly to our administration team (questions@dpalaw.com). We will get back to you shortly.
+                      Thank you for contacting us. Your message has been sent directly to our administration team. We will get back to you shortly.
                     </p>
                     <button
                       onClick={() => setStatus('idle')}

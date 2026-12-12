@@ -9,15 +9,6 @@ export const organizationSchema = {
   url: `${CANONICAL_BASE}/`,
   logo: `${CANONICAL_BASE}/logo.png`,
   image: `${CANONICAL_BASE}/hero-california-bridge.jpg`,
-  email: 'questions@dpalaw.com',
-  address: {
-    '@type': 'PostalAddress',
-    streetAddress: '8880 Rio San Diego Dr., Suite 800',
-    addressLocality: 'San Diego',
-    addressRegion: 'CA',
-    postalCode: '92108',
-    addressCountry: 'US',
-  },
   areaServed: { '@type': 'State', name: 'California' },
   knowsLanguage: ['en', 'es'],
 };

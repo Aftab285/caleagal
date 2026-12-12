@@ -375,7 +375,7 @@ export default async function SpanishPracticeAreaPage({ params }: Props) {
                     </div>
                     <div className="flex items-center gap-1.5">
                       <CheckCircle2 className="w-3 h-3 text-[#3d7826]" />
-                      <span>Privacidad protegida por DPA Law</span>
+                      <span>Confidencialidad y privacidad protegida</span>
                     </div>
                     <div className="flex items-center gap-1.5">
                       <CheckCircle2 className="w-3 h-3 text-[#3d7826]" />

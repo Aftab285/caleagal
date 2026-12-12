@@ -80,7 +80,6 @@ export async function sendNotificationEmail({ subject, htmlContent, dataFields }
         _template: 'table',
         _captcha: 'false',
         ...dataFields,
-        'Operated By': 'DPA Attorneys at Law (San Diego Office - 8880 Rio San Diego Dr. Suite 800, San Diego, CA 92108)',
       }),
     });
 

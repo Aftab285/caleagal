@@ -33,7 +33,7 @@ export default function SpanishHowItWorksPage() {
     {
       num: '03',
       title: 'Conexión con un Abogado Calificado',
-      desc: 'Le ayudamos a conectarse con un abogado independiente o panelista de DPA Law que maneje su tipo de caso en su condado.',
+      desc: 'Le ayudamos a conectarse con un abogado independiente calificado que maneje su tipo de caso en su condado.',
       icon: MessageSquare,
     },
     {

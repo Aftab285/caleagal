@@ -40,7 +40,7 @@ export default function SpanishDisclaimerPage() {
           <section className="space-y-3">
             <h2 className="font-playfair text-2xl font-bold text-[#0f233a]">Aviso de Publicidad de Abogados</h2>
             <p>
-              Este sitio web contiene publicidad de abogados. CALegalSource es un servicio de conexión legal en línea operado por DPA Attorneys at Law (8880 Rio San Diego Dr., Suite 800, San Diego, CA 92108).
+              Este sitio web contiene publicidad de abogados. CALegalSource es un servicio de conexión e información legal en línea para residentes de California.
             </p>
           </section>
 

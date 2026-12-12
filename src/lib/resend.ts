@@ -106,7 +106,7 @@ export async function sendIntakeWithResend(data: IntakeEmailPayload) {
 
       <div style="background-color: #f8fafc; border-top: 1px solid #e2e8f0; padding: 14px 24px; font-size: 11px; color: #64748b; text-align: center;">
         Submission Time: ${timestamp} (Pacific Time)<br />
-        CA Legal Source • Operated by DPA Attorneys at Law (San Diego Office)
+        CA Legal Source • California Legal Matching Platform
       </div>
     </div>
   `;
@@ -185,7 +185,7 @@ export async function sendContactWithResend(data: ContactEmailPayload) {
 
       <div style="background-color: #f8fafc; border-top: 1px solid #e2e8f0; padding: 14px 24px; font-size: 11px; color: #64748b; text-align: center;">
         Submission Time: ${timestamp} (Pacific Time)<br />
-        CA Legal Source • Operated by DPA Attorneys at Law (San Diego Office)
+        CA Legal Source • California Legal Matching Platform
       </div>
     </div>
   `;

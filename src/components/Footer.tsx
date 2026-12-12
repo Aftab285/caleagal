@@ -3,7 +3,7 @@
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Mail, MapPin, Shield, Building2, ArrowRight, ShieldCheck } from 'lucide-react';
+import { MapPin, Shield, ArrowRight, ShieldCheck } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
 import { translations } from '@/data/translations';
 
@@ -62,29 +62,12 @@ export default function Footer() {
               {t.desc}
             </p>
 
-            {/* Operator Box: DPA Attorneys at Law */}
-            <div className="p-3.5 rounded-xl bg-white/5 border border-white/10 space-y-2 max-w-sm text-xs">
-              <div className="flex items-center gap-1.5 text-white font-bold">
-                <Building2 className="w-4 h-4 text-[#52a632]" />
-                <span>{t.operatedBy}</span>
-              </div>
-              <div className="text-gray-400 leading-relaxed text-[11.5px] pl-5.5 space-y-0.5">
-                <p className="text-gray-300 font-medium">{t.sanDiegoOffice}</p>
-                <p>8880 Rio San Diego Dr., Suite 800</p>
-                <p>San Diego, CA 92108</p>
-              </div>
-            </div>
-
             <div className="pt-1 space-y-2.5 text-xs text-gray-400">
               <Link href={intakeHref} className="flex items-center gap-2 text-[#85db61] hover:text-[#a2ea83] font-semibold transition-colors">
                 <ShieldCheck className="w-3.5 h-3.5" />
                 <span>{isEs ? 'Iniciar Evaluación Gratuita en Línea' : 'Start Free Case Evaluation Online'}</span>
                 <ArrowRight className="w-3 h-3" />
               </Link>
-              <a href="mailto:questions@dpalaw.com" aria-label="Email DPA Attorneys at Law" className="flex items-center gap-2 hover:text-white transition-colors">
-                <Mail className="w-3.5 h-3.5 text-[#52a632]" />
-                <span>questions@dpalaw.com</span>
-              </a>
               <div className="flex items-center gap-2">
                 <MapPin className="w-3.5 h-3.5 text-[#52a632]" />
                 <span>{t.servingAll}</span>
@@ -164,7 +147,7 @@ export default function Footer() {
           </p>
 
           <div className="pt-3 flex flex-col sm:flex-row items-center justify-between gap-3 text-gray-400 text-[11px] border-t border-[#12263f]">
-            <p>© {new Date().getFullYear()} CA Legal Source • {t.operatedBy}. {t.rightsReserved}</p>
+            <p>© {new Date().getFullYear()} CA Legal Source. {t.rightsReserved}</p>
             
             {/* Clickable Designer / Developer Credit Link */}
             <div className="text-gray-400 text-[11px]">

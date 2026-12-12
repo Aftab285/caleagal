@@ -164,7 +164,7 @@ export default function ForAttorneysPage() {
                   Application Received Successfully
                 </h4>
                 <p className="text-xs sm:text-sm text-gray-700 leading-relaxed max-w-md mx-auto">
-                  Thank you for submitting your credentials. Our panel administration team (questions@dpalaw.com) will review your State Bar standing and practice profile, and follow up with onboarding materials shortly.
+                  Thank you for submitting your credentials. Our panel administration team will review your State Bar standing and practice profile, and follow up with onboarding materials shortly.
                 </p>
                 <button
                   onClick={() => setStatus('idle')}

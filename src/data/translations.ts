@@ -137,8 +137,8 @@ export const translations = {
     },
     footer: {
       desc: 'CA Legal Source is a California legal assistance and attorney referral platform connecting individuals with qualified attorneys across all 58 California counties.',
-      operatedBy: 'Operated By: DPA Attorneys at Law',
-      sanDiegoOffice: 'San Diego Office',
+      operatedBy: 'California Legal Matching Platform',
+      sanDiegoOffice: 'Statewide California Coverage',
       servingAll: 'Serving All 58 California Counties',
       findHelp: 'Find Legal Help',
       caResources: 'California Resources',
@@ -154,7 +154,7 @@ export const translations = {
       legalDisclaimer: 'Legal Disclaimer',
       accessibility: 'Accessibility Statement',
       noticeTitle: 'Important Legal Notice & Disclaimers',
-      operatorNotice: 'CA Legal Source (calegalsource.com) is operated by DPA Attorneys at Law, located at 8880 Rio San Diego Dr., Suite 800, San Diego, CA 92108. The information provided on this website is for general informational purposes only and does not constitute formal legal advice. No attorney-client relationship is created by using this website, submitting an inquiry, or accessing published resources.',
+      operatorNotice: 'CA Legal Source (calegalsource.com) is a California legal assistance and attorney referral platform. The information provided on this website is for general informational purposes only and does not constitute formal legal advice. No attorney-client relationship is created by using this website, submitting an inquiry, or accessing published resources.',
       referralNotice: 'CA Legal Source connects individuals with participating California attorneys based on objective criteria such as practice area, geography, and availability. We do not guarantee legal representation or specific case outcomes. Free case evaluations apply to qualifying matters; fee structures vary by practice area.',
       rightsReserved: 'All rights reserved.',
     }
@@ -297,8 +297,8 @@ export const translations = {
     },
     footer: {
       desc: 'CA Legal Source es una plataforma de asistencia legal y derivación de abogados de California que conecta a personas con abogados calificados en los 58 condados.',
-      operatedBy: 'Operado Por: DPA Attorneys at Law',
-      sanDiegoOffice: 'Oficina de San Diego',
+      operatedBy: 'Plataforma de Conexión Legal en California',
+      sanDiegoOffice: 'Cobertura Estatal en California',
       servingAll: 'Sirviendo a los 58 Condados de California',
       findHelp: 'Buscar Ayuda Legal',
       caResources: 'Recursos de California',
@@ -314,7 +314,7 @@ export const translations = {
       legalDisclaimer: 'Aviso Legal',
       accessibility: 'Declaración de Accesibilidad',
       noticeTitle: 'Aviso Legal Importante y Descargos',
-      operatorNotice: 'CA Legal Source (calegalsource.com) es operado por DPA Attorneys at Law, ubicado en 8880 Rio San Diego Dr., Suite 800, San Diego, CA 92108. La información provista en este sitio es únicamente para fines informativos generales y no constituye asesoramiento legal formal. Ninguna relación abogado-cliente se crea por el uso de este sitio o el envío de una consulta.',
+      operatorNotice: 'CA Legal Source (calegalsource.com) es una plataforma de asistencia legal y conexión con abogados en California. La información provista en este sitio es únicamente para fines informativos generales y no constituye asesoramiento legal formal. Ninguna relación abogado-cliente se crea por el uso de este sitio o el envío de una consulta.',
       referralNotice: 'CA Legal Source conecta a personas con abogados participantes de California según criterios objetivos como área de práctica, ubicación y disponibilidad. No garantizamos resultados específicos. Las evaluaciones gratuitas aplican a asuntos que califiquen.',
       rightsReserved: 'Todos los derechos reservados.',
     }

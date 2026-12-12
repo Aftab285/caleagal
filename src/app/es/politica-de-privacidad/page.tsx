@@ -10,7 +10,7 @@ export const metadata: Metadata = getMultilingualMetadata({
   locale: 'es',
   enPath: '/privacy-policy',
   esPath: '/es/politica-de-privacidad',
-  title: 'Política de Privacidad | CALegalSource y DPA Law',
+  title: 'Política de Privacidad | CALegalSource',
   description: 'Política de privacidad de CALegalSource, cumplimiento con CCPA/CPRA y protección de datos personales de California.',
 });
 
@@ -31,7 +31,7 @@ export default function SpanishPrivacyPolicyPage() {
               Política de Privacidad
             </h1>
             <p className="text-gray-300 text-base sm:text-lg max-w-3xl leading-relaxed">
-              Última actualización: Enero 2025. Su privacidad es fundamental para CALegalSource y DPA Attorneys at Law.
+              Última actualización: Enero 2025. Su privacidad es fundamental para CALegalSource.
             </p>
           </div>
         </div>
@@ -47,7 +47,7 @@ export default function SpanishPrivacyPolicyPage() {
           <section className="space-y-3">
             <h2 className="font-playfair text-2xl font-bold text-[#0f233a]">2. Uso de la Información</h2>
             <p>
-              Utilizamos la información recopilada exclusivamente para evaluar su caso y conectarlo con un abogado independiente calificado o panelista de DPA Law en California. No vendemos ni compartimos sus datos con fines publicitarios no relacionados.
+              Utilizamos la información recopilada exclusivamente para evaluar su caso y conectarlo con un abogado independiente calificado en California. No vendemos ni compartimos sus datos con fines publicitarios no relacionados.
             </p>
           </section>
 
@@ -60,8 +60,8 @@ export default function SpanishPrivacyPolicyPage() {
 
           <section className="p-6 rounded-2xl bg-[#f8fafc] border border-gray-200 space-y-2 text-xs sm:text-sm text-gray-600">
             <p className="font-bold text-gray-900">Contacto de Privacidad:</p>
-            <p>DPA Attorneys at Law • 8880 Rio San Diego Dr., Suite 800, San Diego, CA 92108</p>
-            <p>Correo: questions@dpalaw.com</p>
+            <p>CALegalSource • Plataforma de Conexión Legal en California</p>
+            <p>Correo: privacy@calegalsource.com</p>
           </section>
         </div>
       </main>

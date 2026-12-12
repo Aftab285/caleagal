@@ -96,7 +96,7 @@ export default function HeroSection() {
         setSubmitted(true);
       } catch (err: any) {
         console.error('Intake submission error:', err);
-        setSubmitError(err.message || (language === 'es' ? 'Hubo un problema al enviar. Por favor intente de nuevo o escriba a questions@dpalaw.com.' : 'There was an issue submitting. Please try again or email questions@dpalaw.com.'));
+        setSubmitError(err.message || (language === 'es' ? 'Hubo un problema al enviar. Por favor intente de nuevo.' : 'There was an issue submitting. Please try again.'));
       } finally {
         setIsSubmitting(false);
       }

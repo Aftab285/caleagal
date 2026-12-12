@@ -10,7 +10,7 @@ export const metadata: Metadata = getMultilingualMetadata({
   locale: 'es',
   enPath: '/terms-of-use',
   esPath: '/es/terminos-de-uso',
-  title: 'Términos de Uso | CALegalSource y DPA Law',
+  title: 'Términos de Uso | CALegalSource',
   description: 'Términos y condiciones de uso de la plataforma de conexión legal CALegalSource en California.',
 });
 
@@ -40,7 +40,7 @@ export default function SpanishTermsOfUsePage() {
           <section className="space-y-3">
             <h2 className="font-playfair text-2xl font-bold text-[#0f233a]">1. Naturaleza del Servicio</h2>
             <p>
-              CALegalSource es un servicio de conexión e información legal en California operado por DPA Attorneys at Law. El envío de una consulta a través de este sitio no crea una relación abogado-cliente hasta que se formalice un acuerdo por escrito con un abogado específico.
+              CALegalSource es un servicio de conexión e información legal en California. El envío de una consulta a través de este sitio no crea una relación abogado-cliente hasta que se formalice un acuerdo por escrito con un abogado específico.
             </p>
           </section>
 

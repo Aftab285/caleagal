@@ -52,7 +52,7 @@ export async function POST(request: Request) {
     console.error('Error in attorney inquiry API:', error);
     return NextResponse.json(
       {
-        error: error.message || 'An error occurred while submitting your application. Please try again or email questions@dpalaw.com.',
+        error: error.message || 'An error occurred while submitting your application. Please try again.',
       },
       { status: 500 }
     );

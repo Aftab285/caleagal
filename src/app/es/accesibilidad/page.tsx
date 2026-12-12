@@ -47,7 +47,7 @@ export default function SpanishAccessibilityPage() {
           <section className="space-y-3">
             <h2 className="font-playfair text-2xl font-bold text-[#0f233a]">Comentarios y Asistencia</h2>
             <p>
-              Si tiene dificultades para acceder a cualquier parte de este sitio web o necesita asistencia en un formato accesible, comuníquese con nosotros a questions@dpalaw.com.
+              Si tiene dificultades para acceder a cualquier parte de este sitio web o necesita asistencia en un formato accesible, comuníquese con nosotros escribiendo a <strong>accessibility@calegalsource.com</strong>.
             </p>
           </section>
         </div>

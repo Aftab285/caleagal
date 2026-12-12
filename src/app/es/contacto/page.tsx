@@ -32,7 +32,7 @@ export default function SpanishContactPage() {
       });
 
       if (!res.ok) {
-        throw new Error('Hubo un error al enviar el mensaje. Por favor intente de nuevo o escriba a questions@dpalaw.com.');
+        throw new Error('Hubo un error al enviar el mensaje. Por favor intente de nuevo.');
       }
 
       setStatus('success');
@@ -80,10 +80,10 @@ export default function SpanishContactPage() {
                 <div>
                   <div className="flex items-center gap-2 text-[#0f233a] font-bold text-lg font-playfair mb-1">
                     <Building2 className="w-5 h-5 text-[#3d7826]" />
-                    <span>Operado por DPA Attorneys at Law</span>
+                    <span>CALegalSource — Cobertura Estatal</span>
                   </div>
                   <p className="text-xs text-gray-600 leading-relaxed">
-                    DPA Law supervisa las operaciones legales de CALegalSource en todo el estado de California.
+                    Brindamos asistencia y conexión legal en línea en todo el estado de California.
                   </p>
                 </div>
 
@@ -91,18 +91,9 @@ export default function SpanishContactPage() {
                   <div className="flex items-start gap-3">
                     <MapPin className="w-4 h-4 text-[#3d7826] shrink-0 mt-0.5" />
                     <div>
-                      <strong className="text-gray-900 block font-semibold">Oficina en San Diego</strong>
-                      <p className="text-gray-600">8880 Rio San Diego Dr.</p>
-                      <p className="text-gray-600">Suite 800</p>
-                      <p className="text-gray-600">San Diego, CA 92108</p>
+                      <strong className="text-gray-900 block font-semibold">Los 58 Condados de California</strong>
+                      <p className="text-gray-600">Atención confidencial mediante nuestro formulario administrativo en línea.</p>
                     </div>
-                  </div>
-
-                  <div className="flex items-center gap-3 pt-2 border-t border-gray-200">
-                    <Mail className="w-4 h-4 text-[#3d7826] shrink-0" />
-                    <a href="mailto:questions@dpalaw.com" className="font-medium text-[#0f233a] hover:text-[#3d7826]">
-                      questions@dpalaw.com
-                    </a>
                   </div>
                 </div>
               </div>

@@ -390,7 +390,7 @@ export default async function PracticeAreaDetailPage({ params }: PageProps) {
 
               {/* Legal Disclaimer Box */}
               <div className="p-4 rounded-xl bg-amber-50/70 border border-amber-200 text-xs text-amber-900 leading-relaxed">
-                <strong>Legal Notice & Disclaimer:</strong> The information provided regarding California {area.name.toLowerCase()} law is for general informational and educational purposes only and does not constitute formal legal advice. CA Legal Source is an attorney referral and legal matching platform operated by DPA Attorneys at Law. Submitting an inquiry does not establish an attorney-client relationship. Free case reviews are available for qualifying matters subject to attorney panel availability.
+                <strong>Legal Notice & Disclaimer:</strong> The information provided regarding California {area.name.toLowerCase()} law is for general informational and educational purposes only and does not constitute formal legal advice. CA Legal Source is an attorney referral and legal matching platform. Submitting an inquiry does not establish an attorney-client relationship. Free case reviews are available for qualifying matters subject to attorney panel availability.
               </div>
 
             </div>

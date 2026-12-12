@@ -120,7 +120,7 @@ export default function SpanishForAttorneysPage() {
                   ¿Por Qué Unirse al Panel de CALegalSource?
                 </h2>
                 <p className="text-sm text-gray-600 leading-relaxed">
-                  Operado por DPA Attorneys at Law, facilitamos la conexión ética y transparente con personas que buscan representación calificada en California.
+                  Facilitamos la conexión ética y transparente con personas que buscan representación calificada en California.
                 </p>
               </div>
 
@@ -145,10 +145,10 @@ export default function SpanishForAttorneysPage() {
               <div className="p-6 rounded-2xl bg-[#0f233a] text-white space-y-3">
                 <div className="flex items-center gap-2 font-bold text-sm">
                   <Building2 className="w-4 h-4 text-[#85db61]" />
-                  <span>DPA Attorneys at Law</span>
+                  <span>Red Legal Estatal de California</span>
                 </div>
                 <p className="text-xs text-gray-300 leading-relaxed">
-                  Oficina en San Diego: 8880 Rio San Diego Dr., Suite 800, San Diego, CA 92108. Contacto: questions@dpalaw.com.
+                  Cobertura en los 58 condados de California • Evaluación directa y confidencial de solicitudes para el panel de abogados.
                 </p>
               </div>
             </div>
